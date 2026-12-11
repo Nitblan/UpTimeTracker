@@ -165,7 +165,3 @@ make clean  # borra los binarios compilados
 ├── Makefile
 └── README.md
 ```
-
-## Licencia
-
-MIT — úsalo, modifícalo, lo que quieras.
