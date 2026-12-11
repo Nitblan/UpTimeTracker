@@ -1,0 +1,15 @@
+[Unit]
+Description=UpTime tracker - registra tiempo de uso del sistema
+After=basic.target
+Before=shutdown.target reboot.target halt.target poweroff.target
+Conflicts=shutdown.target reboot.target halt.target poweroff.target
+
+[Service]
+Type=simple
+ExecStart=/opt/UpTime/bin/tracker
+KillSignal=SIGTERM
+TimeoutStopSec=10
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
