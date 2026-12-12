@@ -20,7 +20,7 @@ install: all
 	systemctl daemon-reload
 	systemctl enable --now uptime-tracker.service
 	@echo ""
-	@echo "Listo. Corre 'UpTime' para ver tus estadisticas."
+	@echo "Demonio Listo. 'UpTime' para ver tus estadisticas :)."
 
 # sudo make uninstall  (conserva /opt/UpTime/sessions.log por si quieres tus datos)
 uninstall:
